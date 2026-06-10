@@ -3,8 +3,8 @@ from openai import OpenAI
 
 ## calling openai api with the base url and api key.
 
-client = OpenAI(base_url = "https://integrate.api.nvidia.com/v1",
-                 api_key = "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"
+client = OpenAI(base_url = "API KEY HERE",
+                 api_key = "API KEY HERE"
                  )
 
 
