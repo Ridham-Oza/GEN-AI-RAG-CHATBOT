@@ -1,4 +1,4 @@
-"""Calling important linraries of langchain and sreamlit and also 
+"""Calling important libraries of langchain and sreamlit and also 
 the NVIDIA endpoints for embedding and chat model. 
 Also, the document loader and text splitter for loading and splitting the documents into chunks. 
 The combine documents for combining the documents into a single document. The chat prompt template 
